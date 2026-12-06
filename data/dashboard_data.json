@@ -9,16 +9,16 @@
       "delta": 1.4630109839141565
     },
     "btc_price": {
-      "value": 44263,
-      "delta": -52.775555057666246
+      "value": 43250,
+      "delta": -53.856330484695235
     },
     "stablecoin_mcap": {
-      "value": 280.2,
-      "delta": -8.909116236609844
+      "value": 279.61,
+      "delta": -9.103889019837029
     },
     "usdt_dominance": {
-      "value": 10.35,
-      "delta": 82.23509385786963
+      "value": 10.47,
+      "delta": 84.35422332577545
     },
     "rwa_tvl": {
       "value": 8.5,
@@ -56,9 +56,9 @@
     "net_5day": 0.7
   },
   "correlation_radar": {
-    "btc_nasdaq": 0.84,
-    "btc_gold": -0.15,
-    "interpretation": "Macro Driven",
+    "btc_nasdaq": 0.79,
+    "btc_gold": -0.07,
+    "interpretation": "Moderately Correlated",
     "period_days": 30
   },
   "polymarket_top5": [
@@ -75,7 +75,7 @@
       "title": "Will Bernie Sanders win the 2028 Democratic presidential nomination?",
       "outcome": "No 100%",
       "probability": 0.9965,
-      "volume": 53150960.84926699,
+      "volume": 53151198.724599,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-bernie-sanders-win-the-2028-democratic-presidential-nomination-879"
@@ -84,7 +84,7 @@
       "title": "Will Chelsea Clinton win the 2028 Democratic presidential nomination?",
       "outcome": "No 99%",
       "probability": 0.989,
-      "volume": 51256023.27382101,
+      "volume": 51256036.453003,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-chelsea-clinton-win-the-2028-democratic-presidential-nomination"
@@ -102,11 +102,11 @@
       "title": "Will Hunter Biden win the 2028 Democratic presidential nomination?",
       "outcome": "No 100%",
       "probability": 0.9985,
-      "volume": 45210072.85342801,
+      "volume": 45211112.76942801,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-person-a-win-the-2028-democratic-presidential-nomination"
     }
   ],
-  "last_updated": "2026-12-05T18:18:32.909878Z"
+  "last_updated": "2026-12-06T00:23:10.126435Z"
 }
