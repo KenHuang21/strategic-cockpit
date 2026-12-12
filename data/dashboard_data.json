@@ -1,24 +1,24 @@
 {
   "metrics": {
     "us_10y_yield": {
-      "value": 4.92,
-      "delta": 17.422434367541754
+      "value": 4.93,
+      "delta": 17.66109785202862
     },
     "fed_net_liquidity": {
       "value": 6743.11,
       "delta": 1.5433348090991517
     },
     "btc_price": {
-      "value": 46925,
-      "delta": -49.93545220796125
+      "value": 47408,
+      "delta": -49.42013677730478
     },
     "stablecoin_mcap": {
-      "value": 282.23,
-      "delta": -8.250782206571182
+      "value": 282.4,
+      "delta": -8.194273344372128
     },
     "usdt_dominance": {
-      "value": 10.03,
-      "delta": 76.62690647903548
+      "value": 9.81,
+      "delta": 72.67475625075473
     },
     "rwa_tvl": {
       "value": 8.5,
@@ -56,8 +56,8 @@
     "net_5day": 0.7
   },
   "correlation_radar": {
-    "btc_nasdaq": 0.76,
-    "btc_gold": 0.04,
+    "btc_nasdaq": 0.79,
+    "btc_gold": -0.12,
     "interpretation": "Moderately Correlated",
     "period_days": 30
   },
@@ -66,16 +66,16 @@
       "title": "Will Oprah Winfrey win the 2028 Democratic presidential nomination?",
       "outcome": "No 100%",
       "probability": 0.9995,
-      "volume": 54806195.537758015,
+      "volume": 54806231.717758015,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-oprah-winfrey-win-the-2028-democratic-presidential-nomination"
     },
     {
       "title": "Will Bernie Sanders win the 2028 Democratic presidential nomination?",
-      "outcome": "No 100%",
-      "probability": 0.9965,
-      "volume": 53193889.647586994,
+      "outcome": "No 99%",
+      "probability": 0.9895,
+      "volume": 53247873.424398996,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-bernie-sanders-win-the-2028-democratic-presidential-nomination-879"
@@ -83,8 +83,8 @@
     {
       "title": "Will Chelsea Clinton win the 2028 Democratic presidential nomination?",
       "outcome": "No 99%",
-      "probability": 0.9935,
-      "volume": 51274793.710191,
+      "probability": 0.9875,
+      "volume": 51291527.960151,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-chelsea-clinton-win-the-2028-democratic-presidential-nomination"
@@ -99,14 +99,14 @@
       "url": "https://polymarket.com/event/will-andrew-yang-win-the-2028-democratic-presidential-nomination"
     },
     {
-      "title": "Will Hunter Biden win the 2028 Democratic presidential nomination?",
+      "title": "Will Tim Walz win the 2028 Democratic presidential nomination?",
       "outcome": "No 100%",
-      "probability": 0.9985,
-      "volume": 45223813.84542801,
+      "probability": 0.9995,
+      "volume": 45268302.95015,
       "volume_24h": 0,
       "flipped": false,
-      "url": "https://polymarket.com/event/will-person-a-win-the-2028-democratic-presidential-nomination"
+      "url": "https://polymarket.com/event/will-tim-walz-win-the-2028-democratic-presidential-nomination-475"
     }
   ],
-  "last_updated": "2026-12-11T10:15:14.242226Z"
+  "last_updated": "2026-12-12T03:25:14.380560Z"
 }
