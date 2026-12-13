@@ -9,16 +9,16 @@
       "delta": 1.5433348090991517
     },
     "btc_price": {
-      "value": 48573,
-      "delta": -48.17719169093877
+      "value": 47869,
+      "delta": -48.92829327102604
     },
     "stablecoin_mcap": {
-      "value": 283.08,
-      "delta": -7.975355939340294
+      "value": 282.66,
+      "delta": -8.110755851121395
     },
     "usdt_dominance": {
-      "value": 9.63,
-      "delta": 69.52277994940799
+      "value": 9.91,
+      "delta": 74.54831080874473
     },
     "rwa_tvl": {
       "value": 8.5,
@@ -56,9 +56,9 @@
     "net_5day": 0.7
   },
   "correlation_radar": {
-    "btc_nasdaq": 0.81,
-    "btc_gold": -0.11,
-    "interpretation": "Macro Driven",
+    "btc_nasdaq": 0.79,
+    "btc_gold": -0.08,
+    "interpretation": "Moderately Correlated",
     "period_days": 30
   },
   "polymarket_top5": [
@@ -74,17 +74,17 @@
     {
       "title": "Will Bernie Sanders win the 2028 Democratic presidential nomination?",
       "outcome": "No 99%",
-      "probability": 0.991,
-      "volume": 53253358.97804999,
+      "probability": 0.992,
+      "volume": 53254529.188079,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-bernie-sanders-win-the-2028-democratic-presidential-nomination-879"
     },
     {
       "title": "Will Chelsea Clinton win the 2028 Democratic presidential nomination?",
-      "outcome": "No 99%",
-      "probability": 0.987,
-      "volume": 51291926.34797199,
+      "outcome": "No 98%",
+      "probability": 0.985,
+      "volume": 51295315.86527798,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-chelsea-clinton-win-the-2028-democratic-presidential-nomination"
@@ -102,11 +102,11 @@
       "title": "Will Tim Walz win the 2028 Democratic presidential nomination?",
       "outcome": "No 100%",
       "probability": 0.9995,
-      "volume": 45268308.99014999,
+      "volume": 45268308.99015,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-tim-walz-win-the-2028-democratic-presidential-nomination-475"
     }
   ],
-  "last_updated": "2026-12-13T07:44:25.437227Z"
+  "last_updated": "2026-12-13T23:10:23.845486Z"
 }
