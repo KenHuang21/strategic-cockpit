@@ -9,16 +9,16 @@
       "delta": 1.5433348090991517
     },
     "btc_price": {
-      "value": 47869,
-      "delta": -48.92829327102604
+      "value": 46860,
+      "delta": -50.004801075440895
     },
     "stablecoin_mcap": {
-      "value": 282.66,
-      "delta": -8.110755851121395
+      "value": 282.65,
+      "delta": -8.112612364466552
     },
     "usdt_dominance": {
-      "value": 9.91,
-      "delta": 74.54831080874473
+      "value": 10.05,
+      "delta": 76.99992731799179
     },
     "rwa_tvl": {
       "value": 8.5,
@@ -33,31 +33,31 @@
   "btc_etf_flows": {
     "flows": [
       {
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "flow": 150
       },
       {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "flow": -50
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "flow": 300
       },
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "flow": 100
       },
       {
-        "date": "2026-12-11",
+        "date": "2026-12-14",
         "flow": 200
       }
     ],
     "net_5day": 0.7
   },
   "correlation_radar": {
-    "btc_nasdaq": 0.79,
-    "btc_gold": -0.08,
+    "btc_nasdaq": 0.7,
+    "btc_gold": 0.07,
     "interpretation": "Moderately Correlated",
     "period_days": 30
   },
@@ -74,8 +74,8 @@
     {
       "title": "Will Bernie Sanders win the 2028 Democratic presidential nomination?",
       "outcome": "No 99%",
-      "probability": 0.992,
-      "volume": 53254529.188079,
+      "probability": 0.993,
+      "volume": 53254779.247076996,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-bernie-sanders-win-the-2028-democratic-presidential-nomination-879"
@@ -84,7 +84,7 @@
       "title": "Will Chelsea Clinton win the 2028 Democratic presidential nomination?",
       "outcome": "No 98%",
       "probability": 0.985,
-      "volume": 51295315.86527798,
+      "volume": 51301647.636489,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-chelsea-clinton-win-the-2028-democratic-presidential-nomination"
@@ -108,5 +108,5 @@
       "url": "https://polymarket.com/event/will-tim-walz-win-the-2028-democratic-presidential-nomination-475"
     }
   ],
-  "last_updated": "2026-12-13T23:10:23.845486Z"
+  "last_updated": "2026-12-14T10:41:52.311781Z"
 }
