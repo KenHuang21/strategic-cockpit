@@ -9,16 +9,16 @@
       "delta": 1.5433348090991517
     },
     "btc_price": {
-      "value": 45333,
-      "delta": -51.633966008385876
+      "value": 45873,
+      "delta": -51.05783695547803
     },
     "stablecoin_mcap": {
-      "value": 281.63,
-      "delta": -8.445116925181498
+      "value": 281.84,
+      "delta": -8.376320254421717
     },
     "usdt_dominance": {
-      "value": 10.0,
-      "delta": 76.04180523131758
+      "value": 9.9,
+      "delta": 74.37418960923031
     },
     "rwa_tvl": {
       "value": 8.5,
@@ -56,9 +56,9 @@
     "net_5day": 0.7
   },
   "correlation_radar": {
-    "btc_nasdaq": 0.74,
-    "btc_gold": -0.11,
-    "interpretation": "Moderately Correlated",
+    "btc_nasdaq": 0.83,
+    "btc_gold": -0.07,
+    "interpretation": "Macro Driven",
     "period_days": 30
   },
   "polymarket_top5": [
@@ -74,8 +74,8 @@
     {
       "title": "Will Bernie Sanders win the 2028 Democratic presidential nomination?",
       "outcome": "No 99%",
-      "probability": 0.988,
-      "volume": 53275760.319019,
+      "probability": 0.989,
+      "volume": 53275885.446925,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-bernie-sanders-win-the-2028-democratic-presidential-nomination-879"
@@ -84,7 +84,7 @@
       "title": "Will Chelsea Clinton win the 2028 Democratic presidential nomination?",
       "outcome": "No 99%",
       "probability": 0.988,
-      "volume": 51282182.555022,
+      "volume": 51282197.972294,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-chelsea-clinton-win-the-2028-democratic-presidential-nomination"
@@ -108,5 +108,5 @@
       "url": "https://polymarket.com/event/will-tim-walz-win-the-2028-democratic-presidential-nomination-475"
     }
   ],
-  "last_updated": "2026-12-17T15:32:45.208139Z"
+  "last_updated": "2026-12-17T19:58:15.081327Z"
 }
