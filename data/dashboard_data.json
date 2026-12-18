@@ -1,24 +1,24 @@
 {
   "metrics": {
     "us_10y_yield": {
-      "value": 4.9,
-      "delta": 16.945107398568016
+      "value": 4.99,
+      "delta": 19.093078758949876
     },
     "fed_net_liquidity": {
       "value": 6749.68,
       "delta": 1.642301471850523
     },
     "btc_price": {
-      "value": 45715,
-      "delta": -51.226408048736246
+      "value": 45823,
+      "delta": -51.11118223815468
     },
     "stablecoin_mcap": {
-      "value": 281.43,
-      "delta": -8.512350237142513
+      "value": 281.63,
+      "delta": -8.445207823890009
     },
     "usdt_dominance": {
-      "value": 9.92,
-      "delta": 74.57426926954773
+      "value": 9.89,
+      "delta": 74.1887021618734
     },
     "rwa_tvl": {
       "value": 8.5,
@@ -56,8 +56,8 @@
     "net_5day": 0.7
   },
   "correlation_radar": {
-    "btc_nasdaq": 0.82,
-    "btc_gold": -0.09,
+    "btc_nasdaq": 0.84,
+    "btc_gold": -0.07,
     "interpretation": "Macro Driven",
     "period_days": 30
   },
@@ -74,8 +74,8 @@
     {
       "title": "Will Bernie Sanders win the 2028 Democratic presidential nomination?",
       "outcome": "No 99%",
-      "probability": 0.989,
-      "volume": 53276424.845023,
+      "probability": 0.9895,
+      "volume": 53276481.503223,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-bernie-sanders-win-the-2028-democratic-presidential-nomination-879"
@@ -84,7 +84,7 @@
       "title": "Will Chelsea Clinton win the 2028 Democratic presidential nomination?",
       "outcome": "No 99%",
       "probability": 0.99,
-      "volume": 51282696.780474,
+      "volume": 51282699.55314,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-chelsea-clinton-win-the-2028-democratic-presidential-nomination"
@@ -108,5 +108,5 @@
       "url": "https://polymarket.com/event/will-tim-walz-win-the-2028-democratic-presidential-nomination-475"
     }
   ],
-  "last_updated": "2026-12-18T20:02:43.503110Z"
+  "last_updated": "2026-12-18T23:40:41.740936Z"
 }
