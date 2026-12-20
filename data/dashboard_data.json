@@ -9,16 +9,16 @@
       "delta": 1.642301471850523
     },
     "btc_price": {
-      "value": 46869,
-      "delta": -49.995198924559105
+      "value": 46301,
+      "delta": -50.60120133576588
     },
     "stablecoin_mcap": {
-      "value": 280.97,
-      "delta": -8.658836743473792
+      "value": 280.91,
+      "delta": -8.679824124901774
     },
     "usdt_dominance": {
-      "value": 9.62,
-      "delta": 69.3668856926002
+      "value": 9.72,
+      "delta": 71.08457736091518
     },
     "rwa_tvl": {
       "value": 8.5,
@@ -57,7 +57,7 @@
   },
   "correlation_radar": {
     "btc_nasdaq": 0.81,
-    "btc_gold": 0.13,
+    "btc_gold": 0.1,
     "interpretation": "Macro Driven",
     "period_days": 30
   },
@@ -83,7 +83,7 @@
     {
       "title": "Will Chelsea Clinton win the 2028 Democratic presidential nomination?",
       "outcome": "No 99%",
-      "probability": 0.9915,
+      "probability": 0.991,
       "volume": 51283488.135269,
       "volume_24h": 0,
       "flipped": false,
@@ -108,5 +108,5 @@
       "url": "https://polymarket.com/event/will-tim-walz-win-the-2028-democratic-presidential-nomination-475"
     }
   ],
-  "last_updated": "2026-12-20T00:20:44.781518Z"
+  "last_updated": "2026-12-20T05:27:40.674057Z"
 }
