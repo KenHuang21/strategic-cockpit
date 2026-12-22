@@ -9,16 +9,16 @@
       "delta": 1.642301471850523
     },
     "btc_price": {
-      "value": 45452,
-      "delta": -51.50700423561545
+      "value": 46914,
+      "delta": -49.94718817015011
     },
     "stablecoin_mcap": {
-      "value": 280.84,
-      "delta": -8.70265086136111
+      "value": 280.61,
+      "delta": -8.77649852475763
     },
     "usdt_dominance": {
-      "value": 9.93,
-      "delta": 74.89448139468283
+      "value": 9.7,
+      "delta": 70.79906186145826
     },
     "rwa_tvl": {
       "value": 8.5,
@@ -56,8 +56,8 @@
     "net_5day": 0.7
   },
   "correlation_radar": {
-    "btc_nasdaq": 0.68,
-    "btc_gold": 0.02,
+    "btc_nasdaq": 0.77,
+    "btc_gold": -0.14,
     "interpretation": "Moderately Correlated",
     "period_days": 30
   },
@@ -73,9 +73,9 @@
     },
     {
       "title": "Will Bernie Sanders win the 2028 Democratic presidential nomination?",
-      "outcome": "No 99%",
-      "probability": 0.994,
-      "volume": 53277349.512533,
+      "outcome": "No 100%",
+      "probability": 0.995,
+      "volume": 53277734.132533,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-bernie-sanders-win-the-2028-democratic-presidential-nomination-879"
@@ -101,12 +101,12 @@
     {
       "title": "Will Tim Walz win the 2028 Democratic presidential nomination?",
       "outcome": "No 100%",
-      "probability": 0.999,
-      "volume": 45258278.043339,
+      "probability": 0.9995,
+      "volume": 45259390.013339,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-tim-walz-win-the-2028-democratic-presidential-nomination-475"
     }
   ],
-  "last_updated": "2026-12-22T15:37:59.332790Z"
+  "last_updated": "2026-12-22T21:01:41.915850Z"
 }
