@@ -9,16 +9,16 @@
       "delta": 1.642301471850523
     },
     "btc_price": {
-      "value": 47180,
-      "delta": -49.66339126631032
+      "value": 46992,
+      "delta": -49.86396952917453
     },
     "stablecoin_mcap": {
-      "value": 280.18,
-      "delta": -8.917429210323156
+      "value": 280.08,
+      "delta": -8.949824510876837
     },
     "usdt_dominance": {
       "value": 9.63,
-      "delta": 69.50039850824868
+      "delta": 69.46066305579072
     },
     "rwa_tvl": {
       "value": 8.5,
@@ -27,37 +27,37 @@
   },
   "global_risk_status": "Risk Off",
   "btc_funding_rate": {
-    "value": 0,
-    "source": "error"
+    "value": 10.95,
+    "source": "Binance"
   },
   "btc_etf_flows": {
     "flows": [
       {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "flow": 150
       },
       {
-        "date": "2026-12-18",
+        "date": "2026-12-21",
         "flow": -50
       },
       {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "flow": 300
       },
       {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "flow": 100
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "flow": 200
       }
     ],
     "net_5day": 0.7
   },
   "correlation_radar": {
-    "btc_nasdaq": 0.67,
-    "btc_gold": 0.05,
+    "btc_nasdaq": 0.73,
+    "btc_gold": 0.1,
     "interpretation": "Moderately Correlated",
     "period_days": 30
   },
@@ -75,7 +75,7 @@
       "title": "Will Bernie Sanders win the 2028 Democratic presidential nomination?",
       "outcome": "No 100%",
       "probability": 0.9955,
-      "volume": 53278249.731283,
+      "volume": 53278263.247783,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-bernie-sanders-win-the-2028-democratic-presidential-nomination-879"
@@ -108,5 +108,5 @@
       "url": "https://polymarket.com/event/will-tim-walz-win-the-2028-democratic-presidential-nomination-475"
     }
   ],
-  "last_updated": "2026-12-23T20:41:00.519302Z"
+  "last_updated": "2026-12-24T00:49:46.865909Z"
 }
