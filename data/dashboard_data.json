@@ -9,16 +9,16 @@
       "delta": 1.642301471850523
     },
     "btc_price": {
-      "value": 49431,
-      "delta": -47.261786640207404
+      "value": 49947,
+      "delta": -46.71126332298435
     },
     "stablecoin_mcap": {
-      "value": 281.02,
-      "delta": -8.642544565513258
+      "value": 280.88,
+      "delta": -8.688387170480558
     },
     "usdt_dominance": {
-      "value": 9.28,
-      "delta": 63.444988447672266
+      "value": 9.21,
+      "delta": 62.14020123627729
     },
     "rwa_tvl": {
       "value": 8.5,
@@ -56,8 +56,8 @@
     "net_5day": 0.7
   },
   "correlation_radar": {
-    "btc_nasdaq": 0.67,
-    "btc_gold": 0.06,
+    "btc_nasdaq": 0.69,
+    "btc_gold": -0.06,
     "interpretation": "Moderately Correlated",
     "period_days": 30
   },
@@ -108,5 +108,5 @@
       "url": "https://polymarket.com/event/will-tim-walz-win-the-2028-democratic-presidential-nomination-475"
     }
   ],
-  "last_updated": "2026-12-25T19:59:08.477830Z"
+  "last_updated": "2026-12-25T23:47:05.638871Z"
 }
