@@ -9,16 +9,16 @@
       "delta": 1.642301471850523
     },
     "btc_price": {
-      "value": 49298,
-      "delta": -47.403685092127304
+      "value": 49214,
+      "delta": -47.49330516702408
     },
     "stablecoin_mcap": {
-      "value": 281.05,
-      "delta": -8.635225036791393
+      "value": 280.99,
+      "delta": -8.652896636882762
     },
     "usdt_dominance": {
       "value": 9.46,
-      "delta": 66.55053093098815
+      "delta": 66.60155758751253
     },
     "rwa_tvl": {
       "value": 8.5,
@@ -56,8 +56,8 @@
     "net_5day": 0.7
   },
   "correlation_radar": {
-    "btc_nasdaq": 0.75,
-    "btc_gold": -0.03,
+    "btc_nasdaq": 0.71,
+    "btc_gold": 0.05,
     "interpretation": "Moderately Correlated",
     "period_days": 30
   },
@@ -84,7 +84,7 @@
       "title": "Will Chelsea Clinton win the 2028 Democratic presidential nomination?",
       "outcome": "No 99%",
       "probability": 0.991,
-      "volume": 51294688.397466,
+      "volume": 51295116.397466,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-chelsea-clinton-win-the-2028-democratic-presidential-nomination"
@@ -92,8 +92,8 @@
     {
       "title": "Will Andrew Yang win the 2028 Democratic presidential nomination?",
       "outcome": "No 100%",
-      "probability": 0.9995,
-      "volume": 49508395.046236,
+      "probability": 0.9985,
+      "volume": 49707405.616236,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-andrew-yang-win-the-2028-democratic-presidential-nomination"
@@ -108,5 +108,5 @@
       "url": "https://polymarket.com/event/will-person-a-win-the-2028-democratic-presidential-nomination"
     }
   ],
-  "last_updated": "2026-12-27T00:03:11.560811Z"
+  "last_updated": "2026-12-27T05:38:49.574960Z"
 }
