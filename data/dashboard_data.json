@@ -1,24 +1,24 @@
 {
   "metrics": {
     "us_10y_yield": {
-      "value": 5.02,
-      "delta": 19.809069212410478
+      "value": 5.04,
+      "delta": 20.28639618138424
     },
     "fed_net_liquidity": {
-      "value": 6749.68,
-      "delta": 1.642301471850523
+      "value": 6758.06,
+      "delta": 1.7685547433823983
     },
     "btc_price": {
-      "value": 48652,
-      "delta": -48.09290614430966
+      "value": 48885,
+      "delta": -47.844317127036454
     },
     "stablecoin_mcap": {
-      "value": 280.37,
-      "delta": -8.856054785951871
+      "value": 280.27,
+      "delta": -8.88918635009081
     },
     "usdt_dominance": {
-      "value": 9.42,
-      "delta": 65.82424583179946
+      "value": 9.35,
+      "delta": 64.55042151915053
     },
     "rwa_tvl": {
       "value": 8.5,
@@ -33,32 +33,32 @@
   "btc_etf_flows": {
     "flows": [
       {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "flow": 150
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "flow": -50
       },
       {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "flow": 300
       },
       {
-        "date": "2026-12-25",
+        "date": "2026-12-28",
         "flow": 100
       },
       {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "flow": 200
       }
     ],
     "net_5day": 0.7
   },
   "correlation_radar": {
-    "btc_nasdaq": 0.71,
-    "btc_gold": 0.09,
-    "interpretation": "Moderately Correlated",
+    "btc_nasdaq": 0.84,
+    "btc_gold": 0.08,
+    "interpretation": "Macro Driven",
     "period_days": 30
   },
   "polymarket_top5": [
@@ -74,8 +74,8 @@
     {
       "title": "Will Bernie Sanders win the 2028 Democratic presidential nomination?",
       "outcome": "No 99%",
-      "probability": 0.9935,
-      "volume": 53291663.774897,
+      "probability": 0.9945,
+      "volume": 53292075.859397,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-bernie-sanders-win-the-2028-democratic-presidential-nomination-879"
@@ -84,7 +84,7 @@
       "title": "Will Chelsea Clinton win the 2028 Democratic presidential nomination?",
       "outcome": "No 99%",
       "probability": 0.993,
-      "volume": 51302707.92063,
+      "volume": 51302712.14313,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-chelsea-clinton-win-the-2028-democratic-presidential-nomination"
@@ -93,7 +93,7 @@
       "title": "Will Andrew Yang win the 2028 Democratic presidential nomination?",
       "outcome": "No 100%",
       "probability": 0.9985,
-      "volume": 49960207.692236,
+      "volume": 49960486.246236,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-andrew-yang-win-the-2028-democratic-presidential-nomination"
@@ -102,11 +102,11 @@
       "title": "Will Hunter Biden win the 2028 Democratic presidential nomination?",
       "outcome": "No 100%",
       "probability": 0.9985,
-      "volume": 45507548.47244,
+      "volume": 45507653.59144,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-person-a-win-the-2028-democratic-presidential-nomination"
     }
   ],
-  "last_updated": "2026-12-28T20:21:41.439960Z"
+  "last_updated": "2026-12-29T03:06:58.470247Z"
 }
