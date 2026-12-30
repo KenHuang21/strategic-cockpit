@@ -9,16 +9,16 @@
       "delta": 1.7685547433823983
     },
     "btc_price": {
-      "value": 48691,
-      "delta": -48.05129682382187
+      "value": 48331,
+      "delta": -48.43538285909377
     },
     "stablecoin_mcap": {
-      "value": 280.61,
-      "delta": -8.776549980632332
+      "value": 280.16,
+      "delta": -8.924552310520081
     },
     "usdt_dominance": {
-      "value": 9.5,
-      "delta": 67.33613289732247
+      "value": 9.47,
+      "delta": 66.68041297148665
     },
     "rwa_tvl": {
       "value": 8.5,
@@ -56,9 +56,9 @@
     "net_5day": 0.7
   },
   "correlation_radar": {
-    "btc_nasdaq": 0.83,
-    "btc_gold": -0.13,
-    "interpretation": "Macro Driven",
+    "btc_nasdaq": 0.69,
+    "btc_gold": -0.09,
+    "interpretation": "Moderately Correlated",
     "period_days": 30
   },
   "polymarket_top5": [
@@ -75,7 +75,7 @@
       "title": "Will Bernie Sanders win the 2028 Democratic presidential nomination?",
       "outcome": "No 99%",
       "probability": 0.9945,
-      "volume": 53292772.688597,
+      "volume": 53292897.319597,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-bernie-sanders-win-the-2028-democratic-presidential-nomination-879"
@@ -84,7 +84,7 @@
       "title": "Will Chelsea Clinton win the 2028 Democratic presidential nomination?",
       "outcome": "No 99%",
       "probability": 0.993,
-      "volume": 51303496.719626,
+      "volume": 51303498.966292,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-chelsea-clinton-win-the-2028-democratic-presidential-nomination"
@@ -92,8 +92,8 @@
     {
       "title": "Will Andrew Yang win the 2028 Democratic presidential nomination?",
       "outcome": "No 100%",
-      "probability": 0.9985,
-      "volume": 50021427.576711,
+      "probability": 0.999,
+      "volume": 50021451.678764,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-andrew-yang-win-the-2028-democratic-presidential-nomination"
@@ -102,11 +102,11 @@
       "title": "Will Hunter Biden win the 2028 Democratic presidential nomination?",
       "outcome": "No 100%",
       "probability": 0.9985,
-      "volume": 45508480.77644,
+      "volume": 45508627.45544,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-person-a-win-the-2028-democratic-presidential-nomination"
     }
   ],
-  "last_updated": "2026-12-30T12:17:01.379092Z"
+  "last_updated": "2026-12-30T19:48:05.445823Z"
 }
