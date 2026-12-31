@@ -9,16 +9,16 @@
       "delta": 1.7685547433823983
     },
     "btc_price": {
-      "value": 50810,
-      "delta": -45.79052374398532
+      "value": 51128,
+      "delta": -45.451247746161805
     },
     "stablecoin_mcap": {
-      "value": 280.23,
-      "delta": -8.902027825596738
+      "value": 280.22,
+      "delta": -8.905647717635354
     },
     "usdt_dominance": {
-      "value": 9.13,
-      "delta": 60.658115555979286
+      "value": 9.07,
+      "delta": 59.60513430976411
     },
     "rwa_tvl": {
       "value": 8.5,
@@ -56,9 +56,9 @@
     "net_5day": 0.7
   },
   "correlation_radar": {
-    "btc_nasdaq": 0.82,
-    "btc_gold": 0.0,
-    "interpretation": "Macro Driven",
+    "btc_nasdaq": 0.77,
+    "btc_gold": 0.03,
+    "interpretation": "Moderately Correlated",
     "period_days": 30
   },
   "polymarket_top5": [
@@ -75,7 +75,7 @@
       "title": "Will Bernie Sanders win the 2028 Democratic presidential nomination?",
       "outcome": "No 100%",
       "probability": 0.9955,
-      "volume": 53292937.970997,
+      "volume": 53293051.076247,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-bernie-sanders-win-the-2028-democratic-presidential-nomination-879"
@@ -83,8 +83,8 @@
     {
       "title": "Will Chelsea Clinton win the 2028 Democratic presidential nomination?",
       "outcome": "No 99%",
-      "probability": 0.992,
-      "volume": 51317149.731,
+      "probability": 0.991,
+      "volume": 51317471.571249,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-chelsea-clinton-win-the-2028-democratic-presidential-nomination"
@@ -102,11 +102,11 @@
       "title": "Will Hunter Biden win the 2028 Democratic presidential nomination?",
       "outcome": "No 100%",
       "probability": 0.9985,
-      "volume": 45508664.62244,
+      "volume": 45508728.52044,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-person-a-win-the-2028-democratic-presidential-nomination"
     }
   ],
-  "last_updated": "2026-12-31T00:49:10.861667Z"
+  "last_updated": "2026-12-31T07:37:00.340064Z"
 }
