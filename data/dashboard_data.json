@@ -9,16 +9,16 @@
       "delta": 1.7685547433823983
     },
     "btc_price": {
-      "value": 51128,
-      "delta": -45.451247746161805
+      "value": 50072,
+      "delta": -46.57790011629272
     },
     "stablecoin_mcap": {
-      "value": 280.22,
-      "delta": -8.905647717635354
+      "value": 280.13,
+      "delta": -8.932041195094738
     },
     "usdt_dominance": {
-      "value": 9.07,
-      "delta": 59.60513430976411
+      "value": 9.22,
+      "delta": 62.25165630158237
     },
     "rwa_tvl": {
       "value": 8.5,
@@ -56,9 +56,9 @@
     "net_5day": 0.7
   },
   "correlation_radar": {
-    "btc_nasdaq": 0.77,
-    "btc_gold": 0.03,
-    "interpretation": "Moderately Correlated",
+    "btc_nasdaq": 0.85,
+    "btc_gold": 0.04,
+    "interpretation": "Macro Driven",
     "period_days": 30
   },
   "polymarket_top5": [
@@ -75,7 +75,7 @@
       "title": "Will Bernie Sanders win the 2028 Democratic presidential nomination?",
       "outcome": "No 100%",
       "probability": 0.9955,
-      "volume": 53293051.076247,
+      "volume": 53293346.796997,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-bernie-sanders-win-the-2028-democratic-presidential-nomination-879"
@@ -84,7 +84,7 @@
       "title": "Will Chelsea Clinton win the 2028 Democratic presidential nomination?",
       "outcome": "No 99%",
       "probability": 0.991,
-      "volume": 51317471.571249,
+      "volume": 51317476.330499,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-chelsea-clinton-win-the-2028-democratic-presidential-nomination"
@@ -102,11 +102,11 @@
       "title": "Will Hunter Biden win the 2028 Democratic presidential nomination?",
       "outcome": "No 100%",
       "probability": 0.9985,
-      "volume": 45508728.52044,
+      "volume": 45508800.66344,
       "volume_24h": 0,
       "flipped": false,
       "url": "https://polymarket.com/event/will-person-a-win-the-2028-democratic-presidential-nomination"
     }
   ],
-  "last_updated": "2026-12-31T07:37:00.340064Z"
+  "last_updated": "2026-12-31T15:44:56.088145Z"
 }
